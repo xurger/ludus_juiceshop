@@ -14,6 +14,8 @@
       - apt-transport-https
       - ca-certificates
       - python3-debian
+      - build-essential
+      - libxml2-dev
     state: present
     update_cache: yes
 
@@ -30,8 +32,8 @@
 
 - name: Add NodeSource repository
   ansible.builtin.deb822_repository:
-    name: nodesource_20.x
-    uris: "https://deb.nodesource.com/node_20.x"
+    name: nodesource_22.x
+    uris: "https://deb.nodesource.com/node_22.x"
     types: deb
     suites: nodistro
     components: main
@@ -39,7 +41,7 @@
     state: present
   register: node_repo
 
-- name: Install NodeJS 20.x
+- name: Install NodeJS 22.x
   apt:
     name: nodejs
     state: present

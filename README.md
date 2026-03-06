@@ -14,8 +14,8 @@ ludus ansible role add -d ./ludus_juiceshop
 ## Requirements
 At least the following Ludus version (wasn't tested with prior versions):
 ```
-Ludus client 1.8.1+994287e
-Ludus Server 1.8.1+994287e
+Ludus client 1.11.5+b9fe95c
+Ludus Server 1.11.5+b9fe95c - community license
 ```
 
 Templates:
